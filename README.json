@@ -338,7 +338,7 @@
             "open_issues": 6,
             "owner": "kosi-libs",
             "repo": "Kodein",
-            "stars": 3336,
+            "stars": 3335,
             "topics": [
               "android",
               "compose",
@@ -805,7 +805,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T15:05:12.416Z",
+    "last_updated": "2026-11-29T15:06:18.544Z",
     "original_repository_info": {
       "archived": false,
       "description": "Awesome books, tutorials, courses, and resources for the Ktor framework ecosystem. ⚡",
