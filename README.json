@@ -19,7 +19,7 @@
             "open_issues": 12,
             "owner": "PatilShreyas",
             "repo": "NotyKT",
-            "stars": 1771,
+            "stars": 1770,
             "topics": [
               "android",
               "api",
@@ -60,7 +60,7 @@
             "open_issues": 14,
             "owner": "ktorio",
             "repo": "ktor-samples",
-            "stars": 1621,
+            "stars": 1620,
             "topics": []
           },
           "first_seen": "2026-08-28T18:13:40.908Z"
@@ -109,7 +109,7 @@
             "id": 442854737,
             "language": "Kotlin",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-27T16:10:11Z",
+            "last_commit": "2026-11-30T18:03:18Z",
             "open_issues": 11,
             "owner": "nomisRev",
             "repo": "ktor-arrow-example",
@@ -369,7 +369,7 @@
             "language": "Kotlin",
             "license": "Apache-2.0",
             "last_commit": "2026-11-10T10:07:38Z",
-            "open_issues": 13,
+            "open_issues": 15,
             "owner": "sksamuel",
             "repo": "hoplite",
             "stars": 1045,
@@ -482,7 +482,7 @@
             "language": "Kotlin",
             "license": "Apache-2.0",
             "last_commit": "2026-11-27T15:09:40Z",
-            "open_issues": 13,
+            "open_issues": 14,
             "owner": "sksamuel",
             "repo": "cohort",
             "stars": 185,
@@ -597,7 +597,7 @@
             "open_issues": 24,
             "owner": "Flaxoos",
             "repo": "extra-ktor-plugins",
-            "stars": 109,
+            "stars": 108,
             "topics": [
               "kotlin",
               "kotlin-multiplatform",
@@ -756,8 +756,8 @@
             "id": 577029437,
             "language": "Kotlin",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-16T17:27:34Z",
-            "open_issues": 6,
+            "last_commit": "2026-11-30T17:25:12Z",
+            "open_issues": 7,
             "owner": "nomisRev",
             "repo": "gcp-pubsub-kt",
             "stars": 24,
@@ -805,7 +805,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-29T15:06:18.544Z",
+    "last_updated": "2026-11-30T18:25:54.785Z",
     "original_repository_info": {
       "archived": false,
       "description": "Awesome books, tutorials, courses, and resources for the Ktor framework ecosystem. ⚡",
