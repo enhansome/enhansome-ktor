@@ -19,7 +19,7 @@
             "open_issues": 12,
             "owner": "PatilShreyas",
             "repo": "NotyKT",
-            "stars": 1770,
+            "stars": 1766,
             "topics": [
               "android",
               "api",
@@ -56,11 +56,11 @@
             "id": 118613634,
             "language": "Kotlin",
             "license": "Apache-2.0",
-            "last_commit": "2026-12-03T03:00:57Z",
-            "open_issues": 15,
+            "last_commit": "2026-12-30T02:42:43Z",
+            "open_issues": 25,
             "owner": "ktorio",
             "repo": "ktor-samples",
-            "stars": 1620,
+            "stars": 1617,
             "topics": []
           },
           "first_seen": "2026-08-28T18:13:40.908Z"
@@ -77,11 +77,11 @@
             "id": 123470901,
             "language": "Kotlin",
             "license": null,
-            "last_commit": "2026-10-30T17:50:17Z",
+            "last_commit": "2026-12-18T00:56:38Z",
             "open_issues": 0,
             "owner": "raharrison",
             "repo": "kotlin-ktor-exposed-starter",
-            "stars": 589,
+            "stars": 588,
             "topics": [
               "exposed",
               "flyway",
@@ -109,8 +109,8 @@
             "id": 442854737,
             "language": "Kotlin",
             "license": "Apache-2.0",
-            "last_commit": "2026-12-02T15:38:01Z",
-            "open_issues": 11,
+            "last_commit": "2026-12-30T15:33:27Z",
+            "open_issues": 12,
             "owner": "nomisRev",
             "repo": "ktor-arrow-example",
             "stars": 307,
@@ -175,7 +175,7 @@
             "open_issues": 0,
             "owner": "dragneelfps",
             "repo": "realworld-kotlin-ktor",
-            "stars": 199,
+            "stars": 198,
             "topics": []
           },
           "first_seen": "2026-08-28T18:13:40.908Z"
@@ -335,7 +335,7 @@
             "language": "Kotlin",
             "license": "MIT",
             "last_commit": "2026-11-03T10:58:13Z",
-            "open_issues": 7,
+            "open_issues": 8,
             "owner": "kosi-libs",
             "repo": "Kodein",
             "stars": 3336,
@@ -368,11 +368,11 @@
             "id": 187727131,
             "language": "Kotlin",
             "license": "Apache-2.0",
-            "last_commit": "2026-12-01T13:12:06Z",
-            "open_issues": 14,
+            "last_commit": "2027-01-01T07:55:49Z",
+            "open_issues": 9,
             "owner": "sksamuel",
             "repo": "hoplite",
-            "stars": 1045,
+            "stars": 1044,
             "topics": [
               "config",
               "config-loader",
@@ -400,7 +400,7 @@
             "open_issues": 12,
             "owner": "kwebio",
             "repo": "kweb-core",
-            "stars": 967,
+            "stars": 965,
             "topics": [
               "dom",
               "html",
@@ -428,7 +428,7 @@
             "open_issues": 27,
             "owner": "papsign",
             "repo": "Ktor-OpenAPI-Generator",
-            "stars": 252,
+            "stars": 251,
             "topics": [
               "kotlin",
               "ktor",
@@ -454,11 +454,11 @@
             "id": 10692938,
             "language": "Kotlin",
             "license": "Apache-2.0",
-            "last_commit": "2025-05-28T21:07:34Z",
-            "open_issues": 1,
+            "last_commit": "2027-01-02T03:19:07Z",
+            "open_issues": 2,
             "owner": "sksamuel",
             "repo": "tribune",
-            "stars": 221,
+            "stars": 220,
             "topics": [
               "arrow-kt",
               "functional-programming",
@@ -481,8 +481,8 @@
             "id": 342731382,
             "language": "Kotlin",
             "license": "Apache-2.0",
-            "last_commit": "2026-12-02T11:01:29Z",
-            "open_issues": 14,
+            "last_commit": "2027-01-02T03:17:10Z",
+            "open_issues": 4,
             "owner": "sksamuel",
             "repo": "cohort",
             "stars": 185,
@@ -491,60 +491,6 @@
               "kotlin",
               "ktor",
               "vertx"
-            ]
-          },
-          "first_seen": "2026-08-28T18:13:40.908Z"
-        },
-        {
-          "node_type": "item",
-          "title": "Kompendium",
-          "description": "Intended to be a non-invasive OpenAPI spec generator for Ktor APIs. By operating entirely through Ktor's plugin architecture, it allows you to incrementally document your API without requiring you to rip out and replace the amazing code you have already written.",
-          "children": [],
-          "repo_info": {
-            "archived": true,
-            "description": "Ktor OpenAPI Spec Generator",
-            "homepage": "https://bkbn.gitbook.io/kompendium",
-            "id": 356919425,
-            "language": "Kotlin",
-            "license": "MIT",
-            "last_commit": "2025-03-31T18:56:15Z",
-            "open_issues": 19,
-            "owner": "bkbnio",
-            "repo": "kompendium",
-            "stars": 166,
-            "topics": [
-              "hacktoberfest",
-              "kotlin",
-              "ktor",
-              "ktor-openapi-generator",
-              "openapi"
-            ]
-          },
-          "first_seen": "2026-08-28T18:13:40.908Z"
-        },
-        {
-          "node_type": "item",
-          "title": "Ktor OpenAPI Spec Generator",
-          "description": "bkbnio/kompendium",
-          "children": [],
-          "repo_info": {
-            "archived": true,
-            "description": "Ktor OpenAPI Spec Generator",
-            "homepage": "https://bkbn.gitbook.io/kompendium",
-            "id": 356919425,
-            "language": "Kotlin",
-            "license": "MIT",
-            "last_commit": "2025-03-31T18:56:15Z",
-            "open_issues": 19,
-            "owner": "bkbnio",
-            "repo": "kompendium",
-            "stars": 166,
-            "topics": [
-              "hacktoberfest",
-              "kotlin",
-              "ktor",
-              "ktor-openapi-generator",
-              "openapi"
             ]
           },
           "first_seen": "2026-08-28T18:13:40.908Z"
@@ -561,7 +507,7 @@
             "id": 428349598,
             "language": "Kotlin",
             "license": "Apache-2.0",
-            "last_commit": "2026-09-14T12:23:53Z",
+            "last_commit": "2026-12-21T19:56:35Z",
             "open_issues": 26,
             "owner": "kafka-kt",
             "repo": "kotlin-kafka",
@@ -593,7 +539,7 @@
             "id": 675010928,
             "language": "Kotlin",
             "license": "NOASSERTION",
-            "last_commit": "2026-11-03T21:46:10Z",
+            "last_commit": "2026-12-14T16:19:44Z",
             "open_issues": 24,
             "owner": "Flaxoos",
             "repo": "extra-ktor-plugins",
@@ -756,8 +702,8 @@
             "id": 577029437,
             "language": "Kotlin",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-30T17:25:12Z",
-            "open_issues": 7,
+            "last_commit": "2026-12-28T17:24:16Z",
+            "open_issues": 5,
             "owner": "nomisRev",
             "repo": "gcp-pubsub-kt",
             "stars": 24,
@@ -799,13 +745,38 @@
             "topics": []
           },
           "first_seen": "2026-08-28T18:13:40.908Z"
+        },
+        {
+          "node_type": "item",
+          "title": "ktor-guard",
+          "description": "Ktor plugin for application-layer API security: IP filtering, rate limiting with automatic bans, attack pattern detection and security headers",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": "Ktor adapter for Guard Core for the JVM",
+            "homepage": "https://guard-core.github.io/ktor-guard/",
+            "id": 1413237273,
+            "language": "Kotlin",
+            "license": "MIT",
+            "last_commit": "2026-12-29T03:53:28Z",
+            "open_issues": 1,
+            "owner": "Guard-Core",
+            "repo": "ktor-guard",
+            "stars": 1,
+            "topics": [
+              "kotlin",
+              "ktor",
+              "security"
+            ]
+          },
+          "first_seen": "2027-01-02T11:59:32.800Z"
         }
       ],
       "title": "Ktor Projects"
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-03T06:19:03.779Z",
+    "last_updated": "2027-01-02T11:59:32.800Z",
     "original_repository_info": {
       "archived": false,
       "description": "Awesome books, tutorials, courses, and resources for the Ktor framework ecosystem. ⚡",
@@ -813,11 +784,11 @@
       "id": 612120969,
       "language": "Kotlin",
       "license": "CC0-1.0",
-      "last_commit": "2026-05-15T09:09:53Z",
-      "open_issues": 2,
+      "last_commit": "2026-12-07T12:57:36Z",
+      "open_issues": 1,
       "owner": "mjovanc",
       "repo": "awesome-ktor",
-      "stars": 496,
+      "stars": 498,
       "topics": [
         "awesome",
         "awesome-list",
@@ -825,7 +796,7 @@
         "ktor"
       ]
     },
-    "original_repository_sha": "01422a5a030769b4aa6f6514fa3c6681055340d8",
+    "original_repository_sha": "7a8ce5b935d7d48c70ee0d6380ae2d3f771ab004",
     "enhanced_repository": "enhansome/enhansome-ktor",
     "enhanced_repository_description": null,
     "title": "Awesome Ktor with stars"
